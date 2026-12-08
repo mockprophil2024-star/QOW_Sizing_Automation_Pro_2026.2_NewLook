@@ -1,0 +1,1 @@
+# QOW_Sizing_Automation_Pro_2026.2_NewLook
